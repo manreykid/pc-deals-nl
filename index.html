@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PC Deals NL – de beste gaming- en pc-deals, automatisch gecheckt</title>
+  <meta name="description" content="PC Deals NL volgt elk uur de prijzen van videokaarten, SSD's, monitoren, randapparatuur en consoles. Alleen échte prijsdalingen en gratis games, direct in je Telegram.">
+  <link rel="canonical" href="https://manreykid.github.io/pc-deals-nl/">
+  <link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <meta name="theme-color" content="#15171c">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="nl_NL">
+  <meta property="og:site_name" content="PC Deals NL">
+  <meta property="og:title" content="PC Deals NL – gaming- en pc-deals, automatisch gecheckt">
+  <meta property="og:description" content="Alleen échte prijsdalingen en gratis games. Volg PC Deals NL gratis op Telegram.">
+  <meta property="og:url" content="https://manreykid.github.io/pc-deals-nl/">
+  <meta property="og:image" content="https://manreykid.github.io/pc-deals-nl/assets/og.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="assets/style.css">
+  <script src="assets/app.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="./" aria-label="PC Deals NL, naar de startpagina">
+        <img src="assets/logo-header.webp" alt="PC Deals NL" width="191" height="48">
+      </a>
+      <nav class="nav" aria-label="Hoofdmenu">
+        <a href="#deals">Deals</a>
+        <a href="#hoe-werkt-het">Hoe werkt het</a>
+        <a href="#vragen">Vragen</a>
+        <a class="btn btn-primary btn-small" href="https://t.me/pcdealnl" rel="noopener">Volg op Telegram</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap">
+        <p class="eyebrow">Gaming · Pc-hardware · Gratis games</p>
+        <h1>De beste gaming- en pc-deals, <span class="accent">automatisch gecheckt</span></h1>
+        <p class="lead">PC Deals NL volgt elk uur de prijzen van videokaarten, SSD's, monitoren, randapparatuur en consoles. Je krijgt alleen échte prijsdalingen en tijdelijk gratis games te zien. Geen nepkortingen, geen spam.</p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="https://t.me/pcdealnl" rel="noopener">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M21.4 3.6 2.9 10.7c-1.2.5-1.2 1.2-.2 1.5l4.7 1.5 1.8 5.6c.2.6.4.8.9.8.4 0 .6-.2.9-.4l2.3-2.2 4.7 3.5c.9.5 1.5.2 1.7-.8l3.1-14.6c.3-1.3-.5-1.9-1.4-1.5Zm-3.3 4.1-8.7 7.9-.3 3.6-1.5-4.7 10-6.4c.5-.3.9-.1.5.1Z"/></svg>
+            Volg PC Deals NL op Telegram
+          </a>
+          <a class="btn btn-ghost" href="#deals">Bekijk de nieuwste deals</a>
+        </div>
+        <ul class="hero-points">
+          <li>Elk uur gecontroleerd</li>
+          <li>Vergeleken met de prijs van 30 dagen</li>
+          <li>Gratis, zonder account</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="deals" class="section">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <h2>Nieuwste deals</h2>
+            <p class="muted" id="updated">Deals laden…</p>
+          </div>
+          <div class="filters" role="group" aria-label="Soort deals">
+            <button class="filter" type="button" data-filter="all" aria-pressed="true">Alles<span class="count" data-count="all"></span></button>
+            <button class="filter" type="button" data-filter="deal" aria-pressed="false">Deals<span class="count" data-count="deal"></span></button>
+            <button class="filter" type="button" data-filter="free" aria-pressed="false">Gratis games<span class="count" data-count="free"></span></button>
+          </div>
+        </div>
+
+        <div id="deal-grid" class="grid" aria-live="polite"></div>
+
+        <div id="empty" class="empty" hidden>
+          <h3>Op dit moment geen actieve deals</h3>
+          <p>Nieuwe deals en gratis games verschijnen hier automatisch. Volg het kanaal om niets te missen.</p>
+          <a class="btn btn-primary btn-small" href="https://t.me/pcdealnl" rel="noopener">Volg op Telegram</a>
+        </div>
+        <p id="error" class="status" hidden>De deals konden niet geladen worden. Probeer het later opnieuw, of bekijk ze direct op <a href="https://t.me/pcdealnl" rel="noopener">Telegram</a>.</p>
+        <noscript><p class="status">Zet JavaScript aan om de deals te zien, of bekijk ze direct op <a href="https://t.me/pcdealnl">Telegram</a>.</p></noscript>
+
+        <p class="note">Prijzen zijn de prijzen op het moment van plaatsen; check altijd de actuele prijs bij de winkel. Links naar winkels zijn affiliate-links (zie <a href="#vragen">hoe verdienen jullie geld?</a>).</p>
+      </div>
+    </section>
+
+    <section id="hoe-werkt-het" class="section alt">
+      <div class="wrap">
+        <h2>Hoe werkt het?</h2>
+        <p class="muted">Geen mensen die deals uitzoeken, maar vaste regels. Daardoor zie je alleen wat écht goedkoper is.</p>
+        <div class="steps">
+          <article class="step">
+            <h3>Prijzen volgen</h3>
+            <p>Elk uur halen we de actuele prijzen op van populaire gaming- en pc-producten, plus de gratis games uit de Epic Games Store.</p>
+          </article>
+          <article class="step">
+            <h3>Vergelijken</h3>
+            <p>Van elk product bewaren we de prijsgeschiedenis. Een deal moet minstens 15% onder het gemiddelde van 30 dagen zitten, of de laagste prijs in 30 dagen zijn.</p>
+          </article>
+          <article class="step">
+            <h3>Direct melden</h3>
+            <p>Echte deals verschijnen meteen in het Telegram-kanaal en op deze pagina. Hetzelfde product hooguit één keer per week, tenzij het nóg goedkoper wordt.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="vragen" class="section">
+      <div class="wrap">
+        <h2>Veelgestelde vragen</h2>
+        <div class="faq">
+          <details>
+            <summary>Wat kost PC Deals NL?</summary>
+            <p>Niets. Je volgt het kanaal gratis; je hebt alleen de Telegram-app nodig. Een account bij ons is niet nodig.</p>
+          </details>
+          <details>
+            <summary>Hoe weet ik dat een deal echt is?</summary>
+            <p>We vergelijken de prijs met de eigen prijsgeschiedenis van het product, niet met de "van"-prijs van een winkel. Zo vallen nepkortingen (eerst de prijs verhogen, dan "korting" geven) vanzelf af.</p>
+          </details>
+          <details>
+            <summary>Hoe verdienen jullie geld?</summary>
+            <p>Links naar winkels zijn affiliate-links. Koop je iets via zo'n link, dan krijgen wij een kleine commissie van de winkel. Jij betaalt niets extra. Welke deals we plaatsen, wordt alleen bepaald door de prijsregels, niet door de commissie.</p>
+          </details>
+          <details>
+            <summary>Welke winkels volgen jullie?</summary>
+            <p>Op dit moment de gratis games uit de Epic Games Store. Prijsdalingen bij bol en andere Nederlandse webshops voor pc-hardware komen er binnenkort bij.</p>
+          </details>
+          <details>
+            <summary>Hoeveel berichten krijg ik?</summary>
+            <p>Meestal een paar per dag, en nooit meer dan vijf tegelijk. Wil je geen meldingen, dan kun je het kanaal dempen en zelf af en toe kijken.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section cta-final">
+      <div class="wrap">
+        <div class="box">
+          <h2>Mis geen deal meer</h2>
+          <p>Volg PC Deals NL op Telegram en krijg échte prijsdalingen en gratis games direct op je telefoon.</p>
+          <a class="btn btn-primary" href="https://t.me/pcdealnl" rel="noopener">Volg PC Deals NL op Telegram</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p>© 2026 PC Deals NL. Deze site bevat affiliate-links: koop je via zo'n link, dan ontvangen wij een kleine commissie, zonder extra kosten voor jou.</p>
+      <nav class="footer-links" aria-label="Voettekst">
+        <a href="privacy.html">Privacy</a>
+        <a href="https://t.me/pcdealnl" rel="noopener">Telegram</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://manreykid.github.io/pc-deals-nl/sitemap.xml
