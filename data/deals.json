@@ -1,4 +1,17 @@
 {
- "updated_at": null,
- "deals": []
+ "updated_at": "2026-12-30T13:59:47+00:00",
+ "deals": [
+  {
+   "id": "epic:6530149f2d574e2a923fe059027e1473:2026-12-30",
+   "kind": "free",
+   "title": "The Survivalists",
+   "price": 0.0,
+   "url": "https://store.epicgames.com/nl/p/the-survivalists-a43bfc",
+   "image": "https://cdn1.epicgames.com/spt-assets/461d258b51204df48ff688cd5a1dcf76/the-survivalists-fldzj.png",
+   "category": "Gratis game",
+   "shop": "Epic Games Store",
+   "posted_at": "2026-12-30T13:59:47+00:00",
+   "free_until": "2026-12-30T16:00:00.000Z"
+  }
+ ]
 }
