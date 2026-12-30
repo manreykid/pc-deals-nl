@@ -1,17 +1,17 @@
 {
- "updated_at": "2026-12-30T13:59:47+00:00",
+ "updated_at": "2026-12-30T16:10:43+00:00",
  "deals": [
   {
-   "id": "epic:6530149f2d574e2a923fe059027e1473:2026-12-30",
+   "id": "epic:59e442a7230d4f5ea04d51c79d4eda1e:2026-12-31",
    "kind": "free",
-   "title": "The Survivalists",
+   "title": "Another Crab's Treasure",
    "price": 0.0,
-   "url": "https://store.epicgames.com/nl/p/the-survivalists-a43bfc",
-   "image": "https://cdn1.epicgames.com/spt-assets/461d258b51204df48ff688cd5a1dcf76/the-survivalists-fldzj.png",
+   "url": "https://store.epicgames.com/nl/p/another-crabs-treasure-643c46",
+   "image": "https://cdn1.epicgames.com/spt-assets/5511fb078e7a4e948cb979268b3628e3/another-crabs-treasure-18jae.jpg",
    "category": "Gratis game",
    "shop": "Epic Games Store",
-   "posted_at": "2026-12-30T13:59:47+00:00",
-   "free_until": "2026-12-30T16:00:00.000Z"
+   "posted_at": "2026-12-30T16:10:43+00:00",
+   "free_until": "2026-12-31T16:00:00.000Z"
   }
  ]
 }
